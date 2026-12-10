@@ -17,7 +17,7 @@ The public source repository is [github.com/MrCyborg256/SmartBusiness-360](https
 
 ## Azure Static Web Apps
 
-The project is configured for static export. In the Azure Static Web Apps build configuration, use `npm run build` as the build command and `out` as the output location. The included GitHub Actions workflow deploys on pushes to `main`; add the `AZURE_STATIC_WEB_APPS_API_TOKEN` repository secret from your Static Web App resource before enabling deployment.
+The project is configured for static export. In the Azure Static Web Apps build configuration, use `npm run build` as the build command and `out` as the output location. The included GitHub Actions workflow downloads the source archive, runs lint and build checks on pushes to `main`, and deploys when the `AZURE_STATIC_WEB_APPS_API_TOKEN` repository secret from your Static Web App resource is configured.
 
 ## Architecture
 
